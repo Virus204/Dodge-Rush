@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DodgeRush/DodgeRush.vcxproj" Id="c3496c2b-fb95-426d-8506-d8f8985bc2ce" />
+</Solution>
